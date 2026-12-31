@@ -1,0 +1,17 @@
+{
+  "name": "Jyan AI Girlfriend",
+  "short_name": "Jyan AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f5fc",
+  "theme_color": "#f5efff",
+  "description": "专属 AI 陪伴",
+  "icons": [
+    {
+      "src": "./assets/sakura.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
